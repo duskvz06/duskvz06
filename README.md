@@ -1,3 +1,4 @@
+<img src="26-12288-548 2X2 ID.jpg" width="150" align="right">
 
 Hi, I'm Andrei Nathaniel Amante!
 
